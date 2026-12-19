@@ -329,8 +329,6 @@ http://122.246.148.122:8188/rtp/233.50.201.175:5140
 http://122.246.148.122:8188/rtp/233.50.201.176:5140
 #EXTINF:-1 tvg-name="杭州青少体育" tvg-logo="https://logo.catvod.com/杭州青少体育.png" group-title="未分组",杭州青少体育
 http://122.246.148.122:8188/rtp/233.50.201.177:5140
-#EXTINF:-1 tvg-name="杭州导视" tvg-logo="https://logo.catvod.com/杭州导视.png" group-title="未分组",杭州导视
-http://122.246.148.122:8188/rtp/233.50.201.182:5140
 #EXTINF:-1 tvg-name="宁波1" tvg-logo="https://logo.catvod.com/宁波1.png" group-title="未分组",宁波1
 http://122.246.148.122:8188/rtp/233.50.201.168:5140
 #EXTINF:-1 tvg-name="宁波2" tvg-logo="https://logo.catvod.com/宁波2.png" group-title="未分组",宁波2
