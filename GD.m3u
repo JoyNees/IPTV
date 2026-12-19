@@ -76,10 +76,6 @@ http://14.145.143.166:14022/rtp/239.77.0.198:5146
 #EXTINF:-1 tvg-id="CCTV17" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV17.png" group-title="广东广州组播 广东电信",CCTV17
 http://14.145.143.166:14022/rtp/239.77.1.121:5146
 #EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png" group-title="广东广州组播 广东电信",广东卫视
-http://14.145.143.166:14022/rtp/239.77.0.153:5146
-#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png" group-title="广东广州组播 广东电信",广东卫视
-http://14.145.143.166:14022/rtp/239.77.0.233:5146
-#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png" group-title="广东广州组播 广东电信",广东卫视
 http://14.145.143.166:14022/rtp/239.77.0.84:5146
 #EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东卫视.png" group-title="广东广州组播 广东电信",广东卫视
 http://14.145.143.166:14022/rtp/239.77.0.166:5146
