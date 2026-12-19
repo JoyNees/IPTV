@@ -359,8 +359,6 @@ http://183.36.240.113:9901/udp/239.253.43.35:5146
 http://183.36.240.113:9901/udp/239.77.0.20:5146
 #EXTINF:-1 tvg-id="都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/都市频道.png" group-title="广东广州组播 广东电信",都市频道
 http://183.36.240.113:9901/udp/239.77.1.124:5146
-#EXTINF:-1 tvg-id="深圳移动SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳移动SD.png" group-title="广东广州组播 广东电信",深圳移动SD
-http://183.36.240.113:9901/udp/239.77.1.175:5146
 #EXTINF:-1 tvg-id="深圳都市频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/深圳都市频道.png" group-title="广东广州组播 广东电信",深圳都市频道
 http://183.36.240.113:9901/udp/239.77.1.176:5146
 #EXTINF:-1 tvg-id="阳江" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/阳江.png" group-title="广东广州组播 广东电信",阳江
