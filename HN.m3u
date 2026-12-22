@@ -95,24 +95,20 @@ http://220.169.100.41:10087/rtp/239.76.245.254:1234
 http://220.169.100.41:10087/rtp/239.76.254.202:9000
 #EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://logo.catvod.com/CCTV4.png" group-title="4K频道",CCTV4K
 http://220.169.100.41:10087/rtp/239.76.254.64:9000
-#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://logo.catvod.com/CCTV4.png" group-title="4K频道",CCTV4K
-http://220.169.100.41:10087/rtp/239.76.254.64:1234
 #EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://logo.catvod.com/CCTV16.png" group-title="4K频道",CCTV16 4K
 http://220.169.100.41:10087/rtp/239.76.254.200:9000
-#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://logo.catvod.com/CCTV16.png" group-title="4K频道",CCTV16 4K
-http://220.169.100.41:10087/rtp/239.76.254.200:1234
 #EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://logo.catvod.com/北京卫视4K.png" group-title="4K频道",北京卫视4K
 http://220.169.100.41:10087/rtp/239.76.253.150:9000
 #EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://logo.catvod.com/北京卫视4K.png" group-title="4K频道",北京卫视4K
 http://220.169.100.41:10087/rtp/239.76.246.150:1234
 #EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://logo.catvod.com/东方卫视4K.png" group-title="4K频道",东方卫视4K
 http://220.169.100.41:10087/rtp/239.76.254.226:9000
-#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://logo.catvod.com/东方卫视4K.png" group-title="4K频道",东方卫视4K
-http://220.169.100.41:10087/rtp/239.76.254.226:1234
 #EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://logo.catvod.com/广东卫视4K.png" group-title="4K频道",广东卫视4K
 http://220.169.100.41:10087/rtp/239.76.254.138:9000
 #EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://logo.catvod.com/深圳卫视4K.png" group-title="4K频道",深圳卫视4K
 http://220.169.100.41:10087/rtp/239.76.254.137:9000
+#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://logo.catvod.com/重庆卫视4K.png" group-title="4K频道",重庆卫视4K
+http://220.169.100.41:10087/rtp/239.76.253.214:9000
 #EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://logo.catvod.com/湖南卫视4K.png" group-title="4K频道",湖南卫视4K
 http://220.169.100.41:10087/rtp/239.76.253.100:9000
 #EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://logo.catvod.com/湖南卫视4K.png" group-title="4K频道",湖南卫视4K
@@ -125,7 +121,7 @@ http://220.169.100.41:10087/rtp/239.76.254.234:9000
 http://220.169.100.41:10087/rtp/239.76.254.222:9000
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://logo.catvod.com/江苏卫视4K.png" group-title="4K频道",江苏卫视4K
 http://220.169.100.41:10087/rtp/239.76.254.218:9000
-#EXTINF:-1 tvg-name="欢笑剧场4K" tvg-logo="https://logo.catvod.com/欢笑剧场4K.png" group-title="4K频道",欢笑剧场4K
+#EXTINF:-1 tvg-name="多彩文体4K" tvg-logo="https://logo.catvod.com/多彩文体4K.png" group-title="4K频道",多彩文体4K
 http://220.169.100.41:10087/rtp/239.76.254.66:9000
 #EXTINF:-1 tvg-name="CGTN" tvg-logo="https://logo.catvod.com/CGTN.png" group-title="数字频道",CGTN
 http://220.169.100.41:10087/rtp/239.76.245.66:1234
@@ -219,14 +215,14 @@ http://220.169.100.41:10087/rtp/239.76.246.110:1234
 http://220.169.100.41:10087/rtp/239.76.252.180:9000
 #EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://logo.catvod.com/文物宝库.png" group-title="数字频道",文物宝库
 http://220.169.100.41:10087/rtp/239.76.245.180:1234
-#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://logo.catvod.com/快乐垂钓.png" group-title="数字频道",快乐垂钓
-http://220.169.100.41:10087/rtp/239.76.246.5:1234
-#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://logo.catvod.com/快乐垂钓.png" group-title="数字频道",快乐垂钓
-http://220.169.100.41:10087/rtp/239.76.253.5:9000
 #EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://logo.catvod.com/四海钓鱼.png" group-title="数字频道",四海钓鱼
 http://220.169.100.41:10087/rtp/239.76.246.4:1234
 #EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://logo.catvod.com/四海钓鱼.png" group-title="数字频道",四海钓鱼
 http://220.169.100.41:10087/rtp/239.76.253.4:9000
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://logo.catvod.com/快乐垂钓.png" group-title="数字频道",快乐垂钓
+http://220.169.100.41:10087/rtp/239.76.246.5:1234
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://logo.catvod.com/快乐垂钓.png" group-title="数字频道",快乐垂钓
+http://220.169.100.41:10087/rtp/239.76.253.5:9000
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://logo.catvod.com/生活时尚.png" group-title="数字频道",生活时尚
 http://220.169.100.41:10087/rtp/239.76.254.73:9000
 #EXTINF:-1 tvg-name="中国天气" tvg-logo="https://logo.catvod.com/中国天气.png" group-title="数字频道",中国天气
@@ -237,6 +233,12 @@ http://220.169.100.41:10087/rtp/239.76.246.61:1234
 http://220.169.100.41:10087/rtp/239.76.254.68:9000
 #EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://logo.catvod.com/动漫秀场.png" group-title="数字频道",动漫秀场
 http://220.169.100.41:10087/rtp/239.76.254.70:9000
+#EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://logo.catvod.com/北京纪实科教.png" group-title="数字频道",北京纪实科教
+http://220.169.100.41:10087/rtp/239.76.254.65:9000
+#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://logo.catvod.com/东方财经.png" group-title="数字频道",东方财经
+http://220.169.100.41:10087/rtp/239.76.254.69:9000
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://logo.catvod.com/都市剧场.png" group-title="数字频道",都市剧场
+http://220.169.100.41:10087/rtp/239.76.254.74:9000
 #EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://logo.catvod.com/金鹰卡通.png" group-title="数字频道",金鹰卡通
 http://220.169.100.41:10087/rtp/239.76.246.107:1234
 #EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://logo.catvod.com/金鹰卡通.png" group-title="数字频道",金鹰卡通
@@ -251,12 +253,6 @@ http://220.169.100.41:10087/rtp/239.76.246.134:1234
 http://220.169.100.41:10087/rtp/239.76.246.135:1234
 #EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://logo.catvod.com/凤凰资讯.png" group-title="数字频道",凤凰资讯
 http://220.169.100.41:10087/rtp/239.76.253.134:9000
-#EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://logo.catvod.com/北京纪实科教.png" group-title="数字频道",北京纪实科教
-http://220.169.100.41:10087/rtp/239.76.254.65:9000
-#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://logo.catvod.com/东方财经.png" group-title="数字频道",东方财经
-http://220.169.100.41:10087/rtp/239.76.254.69:9000
-#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://logo.catvod.com/都市剧场.png" group-title="数字频道",都市剧场
-http://220.169.100.41:10087/rtp/239.76.254.74:9000
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://logo.catvod.com/重庆卫视.png" group-title="卫视频道",重庆卫视
 http://220.169.100.41:10087/rtp/239.76.246.92:1234
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://logo.catvod.com/重庆卫视.png" group-title="卫视频道",重庆卫视
@@ -394,8 +390,6 @@ http://220.169.100.41:10087/rtp/239.76.253.106:9000
 #EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://logo.catvod.com/湖南电影.png" group-title="湖南频道",湖南电影
 http://220.169.100.41:10087/rtp/239.76.246.106:1234
 #EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://logo.catvod.com/湖南电视剧.png" group-title="湖南频道",湖南电视剧
-http://220.169.100.41:10087/rtp/239.76.252.108:9000
-#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://logo.catvod.com/湖南电视剧.png" group-title="湖南频道",湖南电视剧
 http://220.169.100.41:10087/rtp/239.76.246.108:1234
 #EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://logo.catvod.com/湖南娱乐.png" group-title="湖南频道",湖南娱乐
 http://220.169.100.41:10087/rtp/239.76.253.105:9000
@@ -449,6 +443,10 @@ http://220.169.100.41:10087/rtp/239.76.246.64:1234
 http://220.169.100.41:10087/rtp/239.76.248.23:1234
 #EXTINF:-1 tvg-name="常德综合" tvg-logo="https://logo.catvod.com/常德综合.png" group-title="湖南频道",常德综合
 http://220.169.100.41:10087/rtp/239.76.248.10:1234
+#EXTINF:-1 tvg-name="快乐购" tvg-logo="https://logo.catvod.com/快乐购.png" group-title="湖南频道",快乐购
+http://220.169.100.41:10087/rtp/239.76.246.112:1234
+#EXTINF:-1 tvg-name="快乐购" tvg-logo="https://logo.catvod.com/快乐购.png" group-title="湖南频道",快乐购
+http://220.169.100.41:10087/rtp/239.76.253.112:9000
 #EXTINF:-1 tvg-name="临武综合" tvg-logo="https://logo.catvod.com/临武综合.png" group-title="湖南频道",临武综合
 http://220.169.100.41:10087/rtp/239.76.246.66:1234
 #EXTINF:-1 tvg-name="临武综合" tvg-logo="https://logo.catvod.com/临武综合.png" group-title="湖南频道",临武综合
