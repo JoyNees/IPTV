@@ -1,0 +1,387 @@
+#EXTM3U x-tvg-url="https://epg.catvod.com/epg.xml"
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://logo.catvod.com/CCTV1.png" group-title="央视频道",CCTV1
+http://171.213.145.203:4022/rtp/239.94.2.34:5140
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://logo.catvod.com/CCTV1.png" group-title="央视频道",CCTV1
+http://171.213.145.203:4022/rtp/239.94.0.31:5140
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://logo.catvod.com/CCTV1.png" group-title="央视频道",CCTV1
+http://171.213.145.203:4022/rtp/239.94.2.69:5140
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://logo.catvod.com/CCTV2.png" group-title="央视频道",CCTV2
+http://171.213.145.203:4022/rtp/239.94.2.70:5140
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://logo.catvod.com/CCTV2.png" group-title="央视频道",CCTV2
+http://171.213.145.203:4022/rtp/239.94.0.2:5140
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://logo.catvod.com/CCTV2.png" group-title="央视频道",CCTV2
+http://171.213.145.203:4022/rtp/239.94.2.35:5140
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://logo.catvod.com/CCTV3.png" group-title="央视频道",CCTV3
+http://171.213.145.203:4022/rtp/239.94.0.32:5140
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://logo.catvod.com/CCTV4.png" group-title="央视频道",CCTV4
+http://171.213.145.203:4022/rtp/239.94.0.4:5140
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://logo.catvod.com/CCTV5.png" group-title="央视频道",CCTV5
+http://171.213.145.203:4022/rtp/239.94.0.33:5140
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://logo.catvod.com/CCTV5.png" group-title="央视频道",CCTV5
+http://171.213.145.203:4022/rtp/239.94.2.30:5140
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://logo.catvod.com/CCTV5.png" group-title="央视频道",CCTV5+
+http://171.213.145.203:4022/rtp/239.94.0.23:5140
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://logo.catvod.com/CCTV6.png" group-title="央视频道",CCTV6
+http://171.213.145.203:4022/rtp/239.94.2.33:5140
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://logo.catvod.com/CCTV6.png" group-title="央视频道",CCTV6
+http://171.213.145.203:4022/rtp/239.94.0.34:5140
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://logo.catvod.com/CCTV7.png" group-title="央视频道",CCTV7
+http://171.213.145.203:4022/rtp/239.94.0.7:5140
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://logo.catvod.com/CCTV8.png" group-title="央视频道",CCTV8
+http://171.213.145.203:4022/rtp/239.94.0.35:5140
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://logo.catvod.com/CCTV8.png" group-title="央视频道",CCTV8
+http://171.213.145.203:4022/rtp/239.94.2.29:5140
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://logo.catvod.com/CCTV9.png" group-title="央视频道",CCTV9
+http://171.213.145.203:4022/rtp/239.94.2.32:5140
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://logo.catvod.com/CCTV9.png" group-title="央视频道",CCTV9
+http://171.213.145.203:4022/rtp/239.94.0.9:5140
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://logo.catvod.com/CCTV10.png" group-title="央视频道",CCTV10
+http://171.213.145.203:4022/rtp/239.94.0.10:5140
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://logo.catvod.com/CCTV10.png" group-title="央视频道",CCTV10
+http://171.213.145.203:4022/rtp/239.94.2.31:5140
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://logo.catvod.com/CCTV11.png" group-title="央视频道",CCTV11
+http://171.213.145.203:4022/rtp/239.94.0.36:5140
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://logo.catvod.com/CCTV12.png" group-title="央视频道",CCTV12
+http://171.213.145.203:4022/rtp/239.94.0.12:5140
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://logo.catvod.com/CCTV13.png" group-title="央视频道",CCTV13
+http://171.213.145.203:4022/rtp/239.94.0.37:5140
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://logo.catvod.com/CCTV14.png" group-title="央视频道",CCTV14
+http://171.213.145.203:4022/rtp/239.94.0.14:5140
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://logo.catvod.com/CCTV15.png" group-title="央视频道",CCTV15
+http://171.213.145.203:4022/rtp/239.94.0.38:5140
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://logo.catvod.com/CCTV17.png" group-title="央视频道",CCTV17
+http://171.213.145.203:4022/rtp/239.94.0.39:5140
+#EXTINF:-1 tvg-name="CETV1" tvg-logo="https://logo.catvod.com/CETV1.png" group-title="央视频道",CETV1
+http://171.213.145.203:4022/rtp/239.94.1.2:5140
+#EXTINF:-1 tvg-name="CETV4" tvg-logo="https://logo.catvod.com/CETV4.png" group-title="央视频道",CETV4
+http://171.213.145.203:4022/rtp/239.94.1.20:5140
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://logo.catvod.com/CGTN.png" group-title="央视频道",CGTN
+http://171.213.145.203:4022/rtp/239.94.0.40:5140
+#EXTINF:-1 tvg-name="CGTN西语" tvg-logo="https://logo.catvod.com/CGTN西语.png" group-title="央视频道",CGTN西语
+http://171.213.145.203:4022/rtp/239.94.1.65:5140
+#EXTINF:-1 tvg-name="CGTN法语" tvg-logo="https://logo.catvod.com/CGTN法语.png" group-title="央视频道",CGTN法语
+http://171.213.145.203:4022/rtp/239.94.1.66:5140
+#EXTINF:-1 tvg-name="CHC影迷电影" tvg-logo="https://logo.catvod.com/CHC影迷电影.png" group-title="数字频道",CHC影迷电影
+http://171.213.145.203:4022/rtp/239.94.1.174:5140
+#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://logo.catvod.com/CHC家庭影院.png" group-title="数字频道",CHC家庭影院
+http://171.213.145.203:4022/rtp/239.94.1.173:5140
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://logo.catvod.com/CHC动作电影.png" group-title="数字频道",CHC动作电影
+http://171.213.145.203:4022/rtp/239.94.1.175:5140
+#EXTINF:-1 tvg-name="梨园频道" tvg-logo="https://logo.catvod.com/梨园频道.png" group-title="数字频道",梨园频道
+http://171.213.145.203:4022/rtp/239.94.1.16:5140
+#EXTINF:-1 tvg-name="天元围棋" tvg-logo="https://logo.catvod.com/天元围棋.png" group-title="数字频道",天元围棋
+http://171.213.145.203:4022/rtp/239.94.1.152:5140
+#EXTINF:-1 tvg-name="法治天地" tvg-logo="https://logo.catvod.com/法治天地.png" group-title="数字频道",法治天地
+http://171.213.145.203:4022/rtp/239.94.1.166:5140
+#EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://logo.catvod.com/游戏风云.png" group-title="数字频道",游戏风云
+http://171.213.145.203:4022/rtp/239.94.1.46:5140
+#EXTINF:-1 tvg-name="茶频道" tvg-logo="https://logo.catvod.com/茶频道.png" group-title="数字频道",茶频道
+http://171.213.145.203:4022/rtp/239.94.1.154:5140
+#EXTINF:-1 tvg-name="金色学堂" tvg-logo="https://logo.catvod.com/金色学堂.png" group-title="数字频道",金色学堂
+http://171.213.145.203:4022/rtp/239.94.1.165:5140
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://logo.catvod.com/金鹰纪实.png" group-title="数字频道",金鹰纪实
+http://171.213.145.203:4022/rtp/239.94.1.1:5140
+#EXTINF:-1 tvg-name="求索记录" tvg-logo="https://logo.catvod.com/求索记录.png" group-title="数字频道",求索记录
+http://171.213.145.203:4022/rtp/239.94.1.142:5140
+#EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://logo.catvod.com/环球旅游.png" group-title="数字频道",环球旅游
+http://171.213.145.203:4022/rtp/239.94.1.147:5140
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://logo.catvod.com/快乐垂钓.png" group-title="数字频道",快乐垂钓
+http://171.213.145.203:4022/rtp/239.94.1.153:5140
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://logo.catvod.com/四海钓鱼.png" group-title="数字频道",四海钓鱼
+http://171.213.145.203:4022/rtp/239.94.1.168:5140
+#EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://logo.catvod.com/生活时尚.png" group-title="数字频道",生活时尚
+http://171.213.145.203:4022/rtp/239.94.1.146:5140
+#EXTINF:-1 tvg-name="中国交通" tvg-logo="https://logo.catvod.com/中国交通.png" group-title="数字频道",中国交通
+http://171.213.145.203:4022/rtp/239.94.0.87:5140
+#EXTINF:-1 tvg-name="中国天气" tvg-logo="https://logo.catvod.com/中国天气.png" group-title="数字频道",中国天气
+http://171.213.145.203:4022/rtp/239.94.1.167:5140
+#EXTINF:-1 tvg-name="乐游" tvg-logo="https://logo.catvod.com/乐游.png" group-title="数字频道",乐游
+http://171.213.145.203:4022/rtp/239.94.1.164:5140
+#EXTINF:-1 tvg-name="动漫秀场" tvg-logo="https://logo.catvod.com/动漫秀场.png" group-title="数字频道",动漫秀场
+http://171.213.145.203:4022/rtp/239.94.1.171:5140
+#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://logo.catvod.com/凤凰中文.png" group-title="数字频道",凤凰中文
+http://171.213.145.203:4022/rtp/239.94.2.51:5140
+#EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://logo.catvod.com/凤凰中文.png" group-title="数字频道",凤凰中文
+http://171.213.145.203:4022/rtp/239.94.2.52:5140
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://logo.catvod.com/凤凰资讯.png" group-title="数字频道",凤凰资讯
+http://171.213.145.203:4022/rtp/239.94.2.49:5140
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-logo="https://logo.catvod.com/凤凰资讯.png" group-title="数字频道",凤凰资讯
+http://171.213.145.203:4022/rtp/239.94.2.50:5140
+#EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://logo.catvod.com/北京纪实科教.png" group-title="数字频道",北京纪实科教
+http://171.213.145.203:4022/rtp/239.94.0.109:5140
+#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://logo.catvod.com/东方财经.png" group-title="数字频道",东方财经
+http://171.213.145.203:4022/rtp/239.94.1.59:5140
+#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://logo.catvod.com/都市剧场.png" group-title="数字频道",都市剧场
+http://171.213.145.203:4022/rtp/239.94.1.133:5140
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://logo.catvod.com/重庆卫视.png" group-title="卫视频道",重庆卫视
+http://171.213.145.203:4022/rtp/239.94.0.82:5140
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://logo.catvod.com/江苏卫视.png" group-title="卫视频道",江苏卫视
+http://171.213.145.203:4022/rtp/239.94.0.62:5140
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://logo.catvod.com/浙江卫视.png" group-title="卫视频道",浙江卫视
+http://171.213.145.203:4022/rtp/239.94.0.63:5140
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://logo.catvod.com/东方卫视.png" group-title="卫视频道",东方卫视
+http://171.213.145.203:4022/rtp/239.94.0.64:5140
+#EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://logo.catvod.com/深圳卫视.png" group-title="卫视频道",深圳卫视
+http://171.213.145.203:4022/rtp/239.94.0.66:5140
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://logo.catvod.com/北京卫视.png" group-title="卫视频道",北京卫视
+http://171.213.145.203:4022/rtp/239.94.0.65:5140
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://logo.catvod.com/山东卫视.png" group-title="卫视频道",山东卫视
+http://171.213.145.203:4022/rtp/239.94.0.69:5140
+#EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://logo.catvod.com/天津卫视.png" group-title="卫视频道",天津卫视
+http://171.213.145.203:4022/rtp/239.94.0.68:5140
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://logo.catvod.com/贵州卫视.png" group-title="卫视频道",贵州卫视
+http://171.213.145.203:4022/rtp/239.94.0.83:5140
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://logo.catvod.com/四川卫视.png" group-title="卫视频道",四川卫视
+http://171.213.145.203:4022/rtp/239.94.0.60:5140
+#EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://logo.catvod.com/四川卫视.png" group-title="卫视频道",四川卫视
+http://171.213.145.203:4022/rtp/239.94.0.59:5140
+#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://logo.catvod.com/云南卫视.png" group-title="卫视频道",云南卫视
+http://171.213.145.203:4022/rtp/239.94.0.90:5140
+#EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://logo.catvod.com/广西卫视.png" group-title="卫视频道",广西卫视
+http://171.213.145.203:4022/rtp/239.94.0.89:5140
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://logo.catvod.com/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
+http://171.213.145.203:4022/rtp/239.94.0.81:5140
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://logo.catvod.com/安徽卫视.png" group-title="卫视频道",安徽卫视
+http://171.213.145.203:4022/rtp/239.94.0.85:5140
+#EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://logo.catvod.com/江西卫视.png" group-title="卫视频道",江西卫视
+http://171.213.145.203:4022/rtp/239.94.0.79:5140
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://logo.catvod.com/湖北卫视.png" group-title="卫视频道",湖北卫视
+http://171.213.145.203:4022/rtp/239.94.0.84:5140
+#EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://logo.catvod.com/陕西卫视.png" group-title="卫视频道",陕西卫视
+http://171.213.145.203:4022/rtp/239.94.0.92:5140
+#EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://logo.catvod.com/东南卫视.png" group-title="卫视频道",东南卫视
+http://171.213.145.203:4022/rtp/239.94.0.80:5140
+#EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://logo.catvod.com/吉林卫视.png" group-title="卫视频道",吉林卫视
+http://171.213.145.203:4022/rtp/239.94.0.91:5140
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://logo.catvod.com/辽宁卫视.png" group-title="卫视频道",辽宁卫视
+http://171.213.145.203:4022/rtp/239.94.0.101:5140
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://logo.catvod.com/湖南卫视.png" group-title="卫视频道",湖南卫视
+http://171.213.145.203:4022/rtp/239.94.0.61:5140
+#EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://logo.catvod.com/广东卫视.png" group-title="卫视频道",广东卫视
+http://171.213.145.203:4022/rtp/239.94.0.67:5140
+#EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://logo.catvod.com/河南卫视.png" group-title="卫视频道",河南卫视
+http://171.213.145.203:4022/rtp/239.94.0.88:5140
+#EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://logo.catvod.com/河北卫视.png" group-title="卫视频道",河北卫视
+http://171.213.145.203:4022/rtp/239.94.0.86:5140
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://logo.catvod.com/宁夏卫视.png" group-title="卫视频道",宁夏卫视
+http://171.213.145.203:4022/rtp/239.94.0.96:5140
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://logo.catvod.com/甘肃卫视.png" group-title="卫视频道",甘肃卫视
+http://171.213.145.203:4022/rtp/239.94.0.99:5140
+#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://logo.catvod.com/新疆卫视.png" group-title="卫视频道",新疆卫视
+http://171.213.145.203:4022/rtp/239.94.0.98:5140
+#EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://logo.catvod.com/西藏卫视.png" group-title="卫视频道",西藏卫视
+http://171.213.145.203:4022/rtp/239.94.0.97:5140
+#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://logo.catvod.com/兵团卫视.png" group-title="卫视频道",兵团卫视
+http://171.213.145.203:4022/rtp/239.94.0.102:5140
+#EXTINF:-1 tvg-name="康巴卫视" tvg-logo="https://logo.catvod.com/康巴卫视.png" group-title="卫视频道",康巴卫视
+http://171.213.145.203:4022/rtp/239.94.0.78:5140
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://logo.catvod.com/CCTV4.png" group-title="4K频道",CCTV4K
+http://171.213.145.203:4022/rtp/239.94.0.20:5140
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://logo.catvod.com/北京卫视4K.png" group-title="4K频道",北京卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.111:5140
+#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://logo.catvod.com/东方卫视4K.png" group-title="4K频道",东方卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.119:5140
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://logo.catvod.com/广东卫视4K.png" group-title="4K频道",广东卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.114:5140
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://logo.catvod.com/深圳卫视4K.png" group-title="4K频道",深圳卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.113:5140
+#EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://logo.catvod.com/湖南卫视4K.png" group-title="4K频道",湖南卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.116:5140
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://logo.catvod.com/山东卫视4K.png" group-title="4K频道",山东卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.120:5140
+#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://logo.catvod.com/四川卫视4K.png" group-title="4K频道",四川卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.115:5140
+#EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://logo.catvod.com/浙江卫视4K.png" group-title="4K频道",浙江卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.118:5140
+#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://logo.catvod.com/江苏卫视4K.png" group-title="4K频道",江苏卫视4K
+http://171.213.145.203:4022/rtp/239.94.0.117:5140
+#EXTINF:-1 tvg-name="多彩文体4K" tvg-logo="https://logo.catvod.com/多彩文体4K.png" group-title="4K频道",多彩文体4K
+http://171.213.145.203:4022/rtp/239.94.1.176:5140
+#EXTINF:-1 tvg-name="爱上4K" tvg-logo="https://logo.catvod.com/爱上4K.png" group-title="4K频道",爱上4K
+http://171.213.145.203:4022/rtp/239.94.0.21:5140
+#EXTINF:-1 tvg-name="4K乐享超清" tvg-logo="https://logo.catvod.com/4K乐享超清.png" group-title="4K频道",4K乐享超清
+http://171.213.145.203:4022/rtp/239.94.1.162:5140
+#EXTINF:-1 tvg-name="4K少儿" tvg-logo="https://logo.catvod.com/4K少儿.png" group-title="4K频道",4K少儿
+http://171.213.145.203:4022/rtp/239.94.1.70:5140
+#EXTINF:-1 tvg-name="4K纪实" tvg-logo="https://logo.catvod.com/4K纪实.png" group-title="4K频道",4K纪实
+http://171.213.145.203:4022/rtp/239.94.1.69:5140
+#EXTINF:-1 tvg-name="4K视界" tvg-logo="https://logo.catvod.com/4K视界.png" group-title="4K频道",4K视界
+http://171.213.145.203:4022/rtp/239.94.1.60:5140
+#EXTINF:-1 tvg-name="亲子趣学4k" tvg-logo="https://logo.catvod.com/亲子趣学4k.png" group-title="4K频道",亲子趣学4k
+http://171.213.145.203:4022/rtp/239.94.1.156:5140
+#EXTINF:-1 tvg-name="天翼高清4K" tvg-logo="https://logo.catvod.com/天翼高清4K.png" group-title="4K频道",天翼高清4K
+http://171.213.145.203:4022/rtp/239.94.2.41:5140
+#EXTINF:-1 tvg-name="绚影4K" tvg-logo="https://logo.catvod.com/绚影4K.png" group-title="4K频道",绚影4K
+http://171.213.145.203:4022/rtp/239.94.1.150:5140
+#EXTINF:-1 tvg-name="四川文旅体育" tvg-logo="https://logo.catvod.com/四川文旅体育.png" group-title="四川频道",四川文旅体育
+http://171.213.145.203:4022/rtp/239.94.0.71:5140
+#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://logo.catvod.com/四川文化旅游.png" group-title="四川频道",四川文化旅游
+http://171.213.145.203:4022/rtp/239.94.1.5:5140
+#EXTINF:-1 tvg-name="四川文化旅游" tvg-logo="https://logo.catvod.com/四川文化旅游.png" group-title="四川频道",四川文化旅游
+http://171.213.145.203:4022/rtp/239.94.1.6:5140
+#EXTINF:-1 tvg-name="四川经济" tvg-logo="https://logo.catvod.com/四川经济.png" group-title="四川频道",四川经济
+http://171.213.145.203:4022/rtp/239.94.0.70:5140
+#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://logo.catvod.com/四川新闻.png" group-title="四川频道",四川新闻
+http://171.213.145.203:4022/rtp/239.94.0.72:5140
+#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://logo.catvod.com/四川新闻.png" group-title="四川频道",四川新闻
+http://171.213.145.203:4022/rtp/239.94.1.3:5140
+#EXTINF:-1 tvg-name="四川新闻" tvg-logo="https://logo.catvod.com/四川新闻.png" group-title="四川频道",四川新闻
+http://171.213.145.203:4022/rtp/239.94.2.26:5140
+#EXTINF:-1 tvg-name="四川影视文艺" tvg-logo="https://logo.catvod.com/四川影视文艺.png" group-title="四川频道",四川影视文艺
+http://171.213.145.203:4022/rtp/239.94.0.73:5140
+#EXTINF:-1 tvg-name="四川星空购物" tvg-logo="https://logo.catvod.com/四川星空购物.png" group-title="四川频道",四川星空购物
+http://171.213.145.203:4022/rtp/239.94.0.74:5140
+#EXTINF:-1 tvg-name="四川妇女儿童" tvg-logo="https://logo.catvod.com/四川妇女儿童.png" group-title="四川频道",四川妇女儿童
+http://171.213.145.203:4022/rtp/239.94.0.75:5140
+#EXTINF:-1 tvg-name="四川科教" tvg-logo="https://logo.catvod.com/四川科教.png" group-title="四川频道",四川科教
+http://171.213.145.203:4022/rtp/239.94.0.76:5140
+#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://logo.catvod.com/四川乡村.png" group-title="四川频道",四川乡村
+http://171.213.145.203:4022/rtp/239.94.0.77:5140
+#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://logo.catvod.com/四川乡村.png" group-title="四川频道",四川乡村
+http://171.213.145.203:4022/rtp/239.94.1.4:5140
+#EXTINF:-1 tvg-name="四川乡村" tvg-logo="https://logo.catvod.com/四川乡村.png" group-title="四川频道",四川乡村
+http://171.213.145.203:4022/rtp/239.94.1.8:5140
+#EXTINF:-1 tvg-name="峨眉电影" tvg-logo="https://logo.catvod.com/峨眉电影.png" group-title="四川频道",峨眉电影
+http://171.213.145.203:4022/rtp/239.94.0.103:5140
+#EXTINF:-1 tvg-name="成都综合" tvg-logo="https://logo.catvod.com/成都综合.png" group-title="四川频道",成都综合
+http://171.213.145.203:4022/rtp/239.94.0.154:5140
+#EXTINF:-1 tvg-name="成都少儿" tvg-logo="https://logo.catvod.com/成都少儿.png" group-title="四川频道",成都少儿
+http://171.213.145.203:4022/rtp/239.94.2.221:5140
+#EXTINF:-1 tvg-name="成都都市生活" tvg-logo="https://logo.catvod.com/成都都市生活.png" group-title="四川频道",成都都市生活
+http://171.213.145.203:4022/rtp/239.94.0.174:5140
+#EXTINF:-1 tvg-name="成都经济资讯" tvg-logo="https://logo.catvod.com/成都经济资讯.png" group-title="四川频道",成都经济资讯
+http://171.213.145.203:4022/rtp/239.94.0.165:5140
+#EXTINF:-1 tvg-name="成都蓉城先锋" tvg-logo="https://logo.catvod.com/成都蓉城先锋.png" group-title="四川频道",成都蓉城先锋
+http://171.213.145.203:4022/rtp/239.94.1.57:5140
+#EXTINF:-1 tvg-name="乐山综合" tvg-logo="https://logo.catvod.com/乐山综合.png" group-title="四川频道",乐山综合
+http://171.213.145.203:4022/rtp/239.94.0.162:5140
+#EXTINF:-1 tvg-name="自贡综合" tvg-logo="https://logo.catvod.com/自贡综合.png" group-title="四川频道",自贡综合
+http://171.213.145.203:4022/rtp/239.94.0.169:5140
+#EXTINF:-1 tvg-name="自贡文化生活" tvg-logo="https://logo.catvod.com/自贡文化生活.png" group-title="四川频道",自贡文化生活
+http://171.213.145.203:4022/rtp/239.94.0.178:5140
+#EXTINF:-1 tvg-name="广元综合" tvg-logo="https://logo.catvod.com/广元综合.png" group-title="四川频道",广元综合
+http://171.213.145.203:4022/rtp/239.94.0.167:5140
+#EXTINF:-1 tvg-name="德阳新闻综合" tvg-logo="https://logo.catvod.com/德阳新闻综合.png" group-title="四川频道",德阳新闻综合
+http://171.213.145.203:4022/rtp/239.94.0.176:5140
+#EXTINF:-1 tvg-name="内江综合" tvg-logo="https://logo.catvod.com/内江综合.png" group-title="四川频道",内江综合
+http://171.213.145.203:4022/rtp/239.94.0.164:5140
+#EXTINF:-1 tvg-name="内江科教生活" tvg-logo="https://logo.catvod.com/内江科教生活.png" group-title="四川频道",内江科教生活
+http://171.213.145.203:4022/rtp/239.94.0.181:5140
+#EXTINF:-1 tvg-name="凉山综合" tvg-logo="https://logo.catvod.com/凉山综合.png" group-title="四川频道",凉山综合
+http://171.213.145.203:4022/rtp/239.94.0.171:5140
+#EXTINF:-1 tvg-name="凉山彝语综合" tvg-logo="https://logo.catvod.com/凉山彝语综合.png" group-title="四川频道",凉山彝语综合
+http://171.213.145.203:4022/rtp/239.94.0.175:5140
+#EXTINF:-1 tvg-name="资阳综合" tvg-logo="https://logo.catvod.com/资阳综合.png" group-title="四川频道",资阳综合
+http://171.213.145.203:4022/rtp/239.94.0.183:5140
+#EXTINF:-1 tvg-name="宜宾科教文旅" tvg-logo="https://logo.catvod.com/宜宾科教文旅.png" group-title="四川频道",宜宾科教文旅
+http://171.213.145.203:4022/rtp/239.94.0.172:5140
+#EXTINF:-1 tvg-name="宜宾综合" tvg-logo="https://logo.catvod.com/宜宾综合.png" group-title="四川频道",宜宾综合
+http://171.213.145.203:4022/rtp/239.94.0.161:5140
+#EXTINF:-1 tvg-name="攀枝花综合" tvg-logo="https://logo.catvod.com/攀枝花综合.png" group-title="四川频道",攀枝花综合
+http://171.213.145.203:4022/rtp/239.94.0.168:5140
+#EXTINF:-1 tvg-name="泸州综合" tvg-logo="https://logo.catvod.com/泸州综合.png" group-title="四川频道",泸州综合
+http://171.213.145.203:4022/rtp/239.94.0.163:5140
+#EXTINF:-1 tvg-name="泸州科教生活" tvg-logo="https://logo.catvod.com/泸州科教生活.png" group-title="四川频道",泸州科教生活
+http://171.213.145.203:4022/rtp/239.94.0.182:5140
+#EXTINF:-1 tvg-name="雅安综合" tvg-logo="https://logo.catvod.com/雅安综合.png" group-title="四川频道",雅安综合
+http://171.213.145.203:4022/rtp/239.94.0.166:5140
+#EXTINF:-1 tvg-name="雅安文化生活" tvg-logo="https://logo.catvod.com/雅安文化生活.png" group-title="四川频道",雅安文化生活
+http://171.213.145.203:4022/rtp/239.94.0.180:5140
+#EXTINF:-1 tvg-name="眉山综合" tvg-logo="https://logo.catvod.com/眉山综合.png" group-title="四川频道",眉山综合
+http://171.213.145.203:4022/rtp/239.94.0.170:5140
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://logo.catvod.com/嘉佳卡通.png" group-title="四川频道",嘉佳卡通
+http://171.213.145.203:4022/rtp/239.94.1.67:5140
+#EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://logo.catvod.com/优漫卡通.png" group-title="四川频道",优漫卡通
+http://171.213.145.203:4022/rtp/239.94.1.31:5140
+#EXTINF:-1 tvg-name="少儿动画" tvg-logo="https://logo.catvod.com/少儿动画.png" group-title="IPTV频道",少儿动画
+http://171.213.145.203:4022/rtp/239.94.1.33:5140
+#EXTINF:-1 tvg-name="魅力时尚" tvg-logo="https://logo.catvod.com/魅力时尚.png" group-title="IPTV频道",魅力时尚
+http://171.213.145.203:4022/rtp/239.94.1.39:5140
+#EXTINF:-1 tvg-name="热播剧场" tvg-logo="https://logo.catvod.com/热播剧场.png" group-title="IPTV频道",热播剧场
+http://171.213.145.203:4022/rtp/239.94.1.25:5140
+#EXTINF:-1 tvg-name="经典电影" tvg-logo="https://logo.catvod.com/经典电影.png" group-title="IPTV频道",经典电影
+http://171.213.145.203:4022/rtp/239.94.1.21:5140
+#EXTINF:-1 tvg-name="精彩影视" tvg-logo="https://logo.catvod.com/精彩影视.png" group-title="IPTV频道",精彩影视
+http://171.213.145.203:4022/rtp/239.94.1.172:5140
+#EXTINF:-1 tvg-name="iHOT爱体育" tvg-logo="https://logo.catvod.com/iHOT爱体育.png" group-title="IPTV频道",iHOT爱体育
+http://171.213.145.203:4022/rtp/239.94.1.143:5140
+#EXTINF:-1 tvg-name="iHOT爱动漫" tvg-logo="https://logo.catvod.com/iHOT爱动漫.png" group-title="IPTV频道",iHOT爱动漫
+http://171.213.145.203:4022/rtp/239.94.1.141:5140
+#EXTINF:-1 tvg-name="iHOT爱历史" tvg-logo="https://logo.catvod.com/iHOT爱历史.png" group-title="IPTV频道",iHOT爱历史
+http://171.213.145.203:4022/rtp/239.94.1.135:5140
+#EXTINF:-1 tvg-name="iHOT爱喜剧" tvg-logo="https://logo.catvod.com/iHOT爱喜剧.png" group-title="IPTV频道",iHOT爱喜剧
+http://171.213.145.203:4022/rtp/239.94.1.129:5140
+#EXTINF:-1 tvg-name="iHOT爱喜剧" tvg-logo="https://logo.catvod.com/iHOT爱喜剧.png" group-title="IPTV频道",iHOT爱喜剧
+http://171.213.145.203:4022/rtp/239.94.2.71:5140
+#EXTINF:-1 tvg-name="iHOT爱奇谈" tvg-logo="https://logo.catvod.com/iHOT爱奇谈.png" group-title="IPTV频道",iHOT爱奇谈
+http://171.213.145.203:4022/rtp/239.94.1.130:5140
+#EXTINF:-1 tvg-name="iHOT爱幼教" tvg-logo="https://logo.catvod.com/iHOT爱幼教.png" group-title="IPTV频道",iHOT爱幼教
+http://171.213.145.203:4022/rtp/239.94.1.139:5140
+#EXTINF:-1 tvg-name="iHOT爱悬疑" tvg-logo="https://logo.catvod.com/iHOT爱悬疑.png" group-title="IPTV频道",iHOT爱悬疑
+http://171.213.145.203:4022/rtp/239.94.1.136:5140
+#EXTINF:-1 tvg-name="iHOT爱旅行" tvg-logo="https://logo.catvod.com/iHOT爱旅行.png" group-title="IPTV频道",iHOT爱旅行
+http://171.213.145.203:4022/rtp/239.94.1.137:5140
+#EXTINF:-1 tvg-name="iHOT爱浪漫" tvg-logo="https://logo.catvod.com/iHOT爱浪漫.png" group-title="IPTV频道",iHOT爱浪漫
+http://171.213.145.203:4022/rtp/239.94.1.128:5140
+#EXTINF:-1 tvg-name="iHOT爱玩具" tvg-logo="https://logo.catvod.com/iHOT爱玩具.png" group-title="IPTV频道",iHOT爱玩具
+http://171.213.145.203:4022/rtp/239.94.1.140:5140
+#EXTINF:-1 tvg-name="iHOT爱科幻" tvg-logo="https://logo.catvod.com/iHOT爱科幻.png" group-title="IPTV频道",iHOT爱科幻
+http://171.213.145.203:4022/rtp/239.94.1.131:5140
+#EXTINF:-1 tvg-name="iHOT爱谍战" tvg-logo="https://logo.catvod.com/iHOT爱谍战.png" group-title="IPTV频道",iHOT爱谍战
+http://171.213.145.203:4022/rtp/239.94.1.134:5140
+#EXTINF:-1 tvg-name="iHOT爱赛车" tvg-logo="https://logo.catvod.com/iHOT爱赛车.png" group-title="IPTV频道",iHOT爱赛车
+http://171.213.145.203:4022/rtp/239.94.1.144:5140
+#EXTINF:-1 tvg-name="iHOT爱院线" tvg-logo="https://logo.catvod.com/iHOT爱院线.png" group-title="IPTV频道",iHOT爱院线
+http://171.213.145.203:4022/rtp/239.94.1.132:5140
+#EXTINF:-1 tvg-name="bestv" tvg-logo="https://logo.catvod.com/bestv.png" group-title="IPTV频道",bestv
+http://171.213.145.203:4022/rtp/239.94.2.57:5140
+#EXTINF:-1 tvg-name="云看熊猫专区" tvg-logo="https://logo.catvod.com/云看熊猫专区.png" group-title="IPTV频道",云看熊猫专区
+http://171.213.145.203:4022/rtp/239.94.1.7:5140
+#EXTINF:-1 tvg-name="健康养生" tvg-logo="https://logo.catvod.com/健康养生.png" group-title="IPTV频道",健康养生
+http://171.213.145.203:4022/rtp/239.94.1.27:5140
+#EXTINF:-1 tvg-name="全球大片" tvg-logo="https://logo.catvod.com/全球大片.png" group-title="IPTV频道",全球大片
+http://171.213.145.203:4022/rtp/239.94.1.24:5140
+#EXTINF:-1 tvg-name="华语影院" tvg-logo="https://logo.catvod.com/华语影院.png" group-title="IPTV频道",华语影院
+http://171.213.145.203:4022/rtp/239.94.1.22:5140
+#EXTINF:-1 tvg-name="宝宝动画" tvg-logo="https://logo.catvod.com/宝宝动画.png" group-title="IPTV频道",宝宝动画
+http://171.213.145.203:4022/rtp/239.94.1.32:5140
+#EXTINF:-1 tvg-name="少儿天地" tvg-logo="https://logo.catvod.com/少儿天地.png" group-title="IPTV频道",少儿天地
+http://171.213.145.203:4022/rtp/239.94.1.138:5140
+#EXTINF:-1 tvg-name="戏曲精选" tvg-logo="https://logo.catvod.com/戏曲精选.png" group-title="IPTV频道",戏曲精选
+http://171.213.145.203:4022/rtp/239.94.1.37:5140
+#EXTINF:-1 tvg-name="星光院线" tvg-logo="https://logo.catvod.com/星光院线.png" group-title="IPTV频道",星光院线
+http://171.213.145.203:4022/rtp/239.94.1.23:5140
+#EXTINF:-1 tvg-name="来钓鱼吧" tvg-logo="https://logo.catvod.com/来钓鱼吧.png" group-title="IPTV频道",来钓鱼吧
+http://171.213.145.203:4022/rtp/239.94.2.25:5140
+#EXTINF:-1 tvg-name="来钓鱼吧" tvg-logo="https://logo.catvod.com/来钓鱼吧.png" group-title="IPTV频道",来钓鱼吧
+http://171.213.145.203:4022/rtp/239.94.1.148:5140
+#EXTINF:-1 tvg-name="来钓鱼吧" tvg-logo="https://logo.catvod.com/来钓鱼吧.png" group-title="IPTV频道",来钓鱼吧
+http://171.213.145.203:4022/rtp/239.94.2.27:5140
+#EXTINF:-1 tvg-name="热门剧场" tvg-logo="https://logo.catvod.com/热门剧场.png" group-title="IPTV频道",热门剧场
+http://171.213.145.203:4022/rtp/239.94.1.26:5140
+#EXTINF:-1 tvg-name="热门综艺" tvg-logo="https://logo.catvod.com/热门综艺.png" group-title="IPTV频道",热门综艺
+http://171.213.145.203:4022/rtp/239.94.1.35:5140
+#EXTINF:-1 tvg-name="爱乐山" tvg-logo="https://logo.catvod.com/爱乐山.png" group-title="IPTV频道",爱乐山
+http://171.213.145.203:4022/rtp/239.94.2.2:5140
+#EXTINF:-1 tvg-name="爱宠宠物" tvg-logo="https://logo.catvod.com/爱宠宠物.png" group-title="IPTV频道",爱宠宠物
+http://171.213.145.203:4022/rtp/239.94.1.145:5140
+#EXTINF:-1 tvg-name="电信5G" tvg-logo="https://logo.catvod.com/电信5G.png" group-title="IPTV频道",电信5G
+http://171.213.145.203:4022/rtp/239.94.2.4:5140
+#EXTINF:-1 tvg-name="电竞天堂" tvg-logo="https://logo.catvod.com/电竞天堂.png" group-title="IPTV频道",电竞天堂
+http://171.213.145.203:4022/rtp/239.94.1.45:5140
+#EXTINF:-1 tvg-name="百变课堂" tvg-logo="https://logo.catvod.com/百变课堂.png" group-title="IPTV频道",百变课堂
+http://171.213.145.203:4022/rtp/239.94.1.43:5140
+#EXTINF:-1 tvg-name="看天下精选" tvg-logo="https://logo.catvod.com/看天下精选.png" group-title="IPTV频道",看天下精选
+http://171.213.145.203:4022/rtp/239.94.1.68:5140
+#EXTINF:-1 tvg-name="红色影院" tvg-logo="https://logo.catvod.com/红色影院.png" group-title="IPTV频道",红色影院
+http://171.213.145.203:4022/rtp/239.94.1.48:5140
+#EXTINF:-1 tvg-name="经典剧场" tvg-logo="https://logo.catvod.com/经典剧场.png" group-title="IPTV频道",经典剧场
+http://171.213.145.203:4022/rtp/239.94.1.49:5140
+#EXTINF:-1 tvg-name="麻辣体育" tvg-logo="https://logo.catvod.com/麻辣体育.png" group-title="IPTV频道",麻辣体育
+http://171.213.145.203:4022/rtp/239.94.2.28:5140
+#EXTINF:-1 tvg-name="麻辣体育" tvg-logo="https://logo.catvod.com/麻辣体育.png" group-title="IPTV频道",麻辣体育
+http://171.213.145.203:4022/rtp/239.94.1.149:5140
+#EXTINF:-1 tvg-name="谍战剧场" tvg-logo="https://logo.catvod.com/谍战剧场.png" group-title="IPTV频道",谍战剧场
+http://171.213.145.203:4022/rtp/239.94.1.28:5140
+#EXTINF:-1 tvg-name="青春动漫" tvg-logo="https://logo.catvod.com/青春动漫.png" group-title="IPTV频道",青春动漫
+http://171.213.145.203:4022/rtp/239.94.1.34:5140
