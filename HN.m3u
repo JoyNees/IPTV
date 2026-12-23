@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://epg.catvod.com/epg.xml"
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://logo.catvod.com/湖南经视.png" group-title="未分组",湖南经视
+http://220.169.100.41:10087/rtp/239.76.246.103:1234
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://logo.catvod.com/湖南经视.png" group-title="未分组",湖南经视
+http://220.169.100.41:10087/rtp/239.76.253.103:9000
