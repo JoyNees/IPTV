@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.catvod.com/epg.xml"
 #EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://logo.catvod.com/浙江卫视4K.png" group-title="未分组",浙江卫视4K
-http://yulang132.cn:4022/rtp/239.94.0.118:5140
+http://113.65.163.139:4333/rtp/239.77.0.58:5146
 #EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://logo.catvod.com/湖南卫视4K.png" group-title="未分组",湖南卫视4K
-http://yulang132.cn:4022/rtp/239.94.0.116:5140
+http://113.65.163.139:4333/rtp/239.77.0.56:5146
